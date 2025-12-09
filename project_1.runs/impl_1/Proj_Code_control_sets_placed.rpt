@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date         : Mon Dec  8 19:49:17 2025
-| Host         : EECE-L-KB213-01 running 64-bit major release  (build 9200)
+| Date         : Tue Dec  9 13:29:10 2025
+| Host         : EECE-L-KB211-05 running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file Proj_Code_control_sets_placed.rpt
 | Design       : Proj_Code
 | Device       : xc7a100t
@@ -23,11 +23,11 @@ Table of Contents
 +----------------------------------------------------------+-------+
 |                          Status                          | Count |
 +----------------------------------------------------------+-------+
-| Total control sets                                       |    20 |
-|    Minimum number of control sets                        |    20 |
+| Total control sets                                       |    16 |
+|    Minimum number of control sets                        |    16 |
 |    Addition due to synthesis replication                 |     0 |
 |    Addition due to physical synthesis replication        |     0 |
-| Unused register locations in slices containing registers |    83 |
+| Unused register locations in slices containing registers |    61 |
 +----------------------------------------------------------+-------+
 * Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
 ** Run report_qor_suggestions for automated merging and remapping suggestions
@@ -39,15 +39,15 @@ Table of Contents
 +--------------------+-------+
 |       Fanout       | Count |
 +--------------------+-------+
-| Total control sets |    20 |
-| >= 0 to < 4        |     7 |
+| Total control sets |    16 |
+| >= 0 to < 4        |     6 |
 | >= 4 to < 6        |     0 |
 | >= 6 to < 8        |     1 |
 | >= 8 to < 10       |     0 |
 | >= 10 to < 12      |     0 |
-| >= 12 to < 14      |     2 |
+| >= 12 to < 14      |     1 |
 | >= 14 to < 16      |     0 |
-| >= 16              |    10 |
+| >= 16              |     8 |
 +--------------------+-------+
 * Control sets can be remapped at either synth_design or opt_design
 
@@ -58,12 +58,12 @@ Table of Contents
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
-| No           | No                    | No                     |             184 |           72 |
+| No           | No                    | No                     |             180 |           68 |
 | No           | No                    | Yes                    |               0 |            0 |
 | No           | Yes                   | No                     |              53 |           15 |
-| Yes          | No                    | No                     |              97 |           34 |
+| Yes          | No                    | No                     |              71 |           21 |
 | Yes          | No                    | Yes                    |               0 |            0 |
-| Yes          | Yes                   | No                     |              31 |           10 |
+| Yes          | Yes                   | No                     |               3 |            3 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
 
@@ -74,25 +74,21 @@ Table of Contents
 |        Clock Signal       |         Enable Signal        |         Set/Reset Signal        | Slice Load Count | Bel Load Count | Bels / Slice |
 +---------------------------+------------------------------+---------------------------------+------------------+----------------+--------------+
 |  CLK100MHZ_IBUF_BUFG      | D1/bit_count                 | D1/bit_count[0]_i_1_n_0         |                1 |              1 |         1.00 |
-|  CLK100MHZ_IBUF_BUFG      | S1/selected_digit[2]_i_1_n_0 | S1/anode[0]_i_1_n_0             |                1 |              1 |         1.00 |
 |  CLK100MHZ_IBUF_BUFG      | S1/selected_digit[2]_i_1_n_0 | S1/anode[6]_i_1_n_0             |                1 |              1 |         1.00 |
-|  CLK100MHZ_IBUF_BUFG      | Uart/op_data_i_1_n_0         |                                 |                1 |              1 |         1.00 |
-|  T1/db1/U1/slow_clk       |                              |                                 |                1 |              2 |         2.00 |
+|  CLK100MHZ_IBUF_BUFG      | S1/selected_digit[2]_i_1_n_0 | S1/anode[0]_i_1_n_0             |                1 |              1 |         1.00 |
 |  T1/db2/U1/slow_clk_reg_0 |                              |                                 |                1 |              2 |         2.00 |
-|  CLK100MHZ_IBUF_BUFG      | D1/bit_count                 |                                 |                1 |              3 |         3.00 |
+|  T1/db1/U1/slow_clk       |                              |                                 |                2 |              2 |         1.00 |
+|  CLK100MHZ_IBUF_BUFG      | D1/bit_count                 |                                 |                2 |              3 |         1.50 |
 |  CLK100MHZ_IBUF_BUFG      | D1/counter                   |                                 |                2 |              7 |         3.50 |
-|  CLK100MHZ_IBUF_BUFG      | Uart/counter                 | Uart/counter[0]_i_1__2_n_0      |                3 |             12 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG      | S1/selected_digit[2]_i_1_n_0 |                                 |                4 |             13 |         3.25 |
-|  CLK100MHZ_IBUF_BUFG      | Uart/p_0_in__5               | Uart/bit_count0                 |                4 |             16 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG      | S1/selected_digit[2]_i_1_n_0 |                                 |                5 |             13 |         2.60 |
 |  CLK100MHZ_IBUF_BUFG      |                              | S1/selected_digit[2]_i_1_n_0    |                5 |             17 |         3.40 |
-|  CLK100MHZ_IBUF_BUFG      |                              | T1/db1/U1/counter[0]_i_1_n_0    |                5 |             18 |         3.60 |
 |  CLK100MHZ_IBUF_BUFG      |                              | T1/db2/U1/counter[0]_i_1__0_n_0 |                5 |             18 |         3.60 |
-|  CLK100MHZ_IBUF_BUFG      | D1/data_out[23]_i_1_n_0      |                                 |                7 |             24 |         3.43 |
-|  CLK100MHZ_IBUF_BUFG      | D1/shift_reg_0               |                                 |                4 |             24 |         6.00 |
-|  T1/db1/d0/CLK            |                              |                                 |                9 |             24 |         2.67 |
+|  CLK100MHZ_IBUF_BUFG      |                              | T1/db1/U1/counter[0]_i_1_n_0    |                5 |             18 |         3.60 |
 |  T1/db2/d0/CLK            |                              |                                 |                6 |             24 |         4.00 |
-|  CLK100MHZ_IBUF_BUFG      | Uart/state__0                |                                 |               15 |             25 |         1.67 |
-|  CLK100MHZ_IBUF_BUFG      |                              |                                 |               55 |            132 |         2.40 |
+|  CLK100MHZ_IBUF_BUFG      | D1/data_out[23]_i_1_n_0      |                                 |                6 |             24 |         4.00 |
+|  CLK100MHZ_IBUF_BUFG      | D1/shift_reg_0               |                                 |                6 |             24 |         4.00 |
+|  T1/db1/d0/CLK            |                              |                                 |                8 |             24 |         3.00 |
+|  CLK100MHZ_IBUF_BUFG      |                              |                                 |               51 |            128 |         2.51 |
 +---------------------------+------------------------------+---------------------------------+------------------+----------------+--------------+
 
 

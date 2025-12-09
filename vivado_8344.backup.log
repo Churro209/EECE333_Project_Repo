@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Tue Dec  9 13:02:57 2025
+# Process ID: 8344
+# Current directory: C:/Users/bennerj4/EECE333_Project_Repo
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent14604 C:\Users\bennerj4\EECE333_Project_Repo\project_1.xpr
+# Log file: C:/Users/bennerj4/EECE333_Project_Repo/vivado.log
+# Journal file: C:/Users/bennerj4/EECE333_Project_Repo\vivado.jou
+# Running On        :EECE-L-KB211-05
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26100
+# Processor Detail  :Intel(R) Core(TM) i7-14700
+# CPU Frequency     :2112 MHz
+# CPU Physical cores:20
+# CPU Logical cores :28
+# Host memory       :34031 MB
+# Swap memory       :5100 MB
+# Total Virtual     :39131 MB
+# Available Virtual :29617 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/bennerj4/EECE333_Project_Repo/project_1.xpr

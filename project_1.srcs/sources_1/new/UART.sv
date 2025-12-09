@@ -30,7 +30,7 @@ output reg op_data
     typedef enum{IDLE, SEND_DATA} UART_STATES_E;
     UART_STATES_E state = IDLE;
     //parameter BaudRate = 9600; 
-    parameter ticks_per_bit = 2604; // (system clock /(9.6 KHz*2) )/2 half cycle 
+    parameter ticks_per_bit = 112676; // (system clock /(9.6 KHz*2) )/2 half cycle 
     reg [14:0] counter;  
     reg slow_clk;         
     reg UART_BUSY; 
@@ -46,7 +46,7 @@ output reg op_data
                                 bit_count <= 0; 
                                 slow_clk<=0; 
                                 UART_BUSY <=0; 
-                                //op_data <= 1; //IDLE high 
+                                op_data <= 1; //IDLE high 
                                 if((in_data_good == 1) && (UART_BUSY == 0))
                                 begin
                                     state <= SEND_DATA;
@@ -60,21 +60,17 @@ output reg op_data
                             end
                        
                 SEND_DATA : begin
-                                if (counter < ticks_per_bit)
+                                if (counter < ticks_per_bit-1)
                                     counter <= counter + 1;
+                                //send a bit at 9600 Hz
                                 else 
                                     begin
                                         counter <=0;
-                                        slow_clk <= ~slow_clk;
-                                        
-                                        if(slow_clk ==1)
-                                        begin
-                                            op_data = data_tx[bit_count];
-                                            bit_count = bit_count+1; 
-                                        end
+                                        op_data <= data_tx[bit_count];
+                                        bit_count <= bit_count+1; 
                                         if(bit_count == 40)
                                             state <= IDLE;
-                                    end   
+                                    end
                             end
             default : state <= IDLE; 
         endcase

@@ -1,8 +1,8 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date             : Mon Dec  8 19:49:44 2025
-| Host             : EECE-L-KB213-01 running 64-bit major release  (build 9200)
+| Date             : Tue Dec  9 13:29:44 2025
+| Host             : EECE-L-KB211-05 running 64-bit major release  (build 9200)
 | Command          : report_power -file Proj_Code_power_routed.rpt -pb Proj_Code_power_summary_routed.pb -rpx Proj_Code_power_routed.rpx
 | Design           : Proj_Code
 | Device           : xc7a100tcsg324-1
@@ -53,13 +53,13 @@ Table of Contents
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
 | Clocks         |     0.003 |        3 |       --- |             --- |
-| Slice Logic    |    <0.001 |     3199 |       --- |             --- |
-|   LUT as Logic |    <0.001 |     2168 |     63400 |            3.42 |
-|   CARRY4       |    <0.001 |      512 |     15850 |            3.23 |
-|   Register     |    <0.001 |      365 |    126800 |            0.29 |
-|   F7/F8 Muxes  |    <0.001 |       11 |     63400 |            0.02 |
-|   Others       |     0.000 |       24 |       --- |             --- |
-| Signals        |    <0.001 |     2885 |       --- |             --- |
+| Slice Logic    |    <0.001 |     3087 |       --- |             --- |
+|   LUT as Logic |    <0.001 |     2136 |     63400 |            3.37 |
+|   Register     |    <0.001 |      307 |    126800 |            0.24 |
+|   CARRY4       |    <0.001 |      501 |     15850 |            3.16 |
+|   F7/F8 Muxes  |    <0.001 |        9 |     63400 |            0.01 |
+|   Others       |     0.000 |       22 |       --- |             --- |
+| Signals        |    <0.001 |     2774 |       --- |             --- |
 | I/O            |     0.009 |       38 |       210 |           18.10 |
 | Static Power   |     0.097 |          |           |                 |
 | Total          |     0.110 |          |           |                 |
