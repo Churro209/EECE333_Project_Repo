@@ -38,32 +38,31 @@ output reg op_data
     reg [15:0] bit_count; 
     reg [39:0] data_tx;
      
-    always @(posedge  in_CLK)begin
-        case(state)
-            IDLE    :   begin
-                          /*  counter <= 0; 
-                            bit_count <= 0; 
-                            //slow_clk<=0; 
-                            UART_BUSY <=0; 
-                            //op_data <= 1; //IDLE high 
-                            if((in_data_good == 1) && (UART_BUSY == 0))
-                            begin
-                                state <= SEND_DATA;
-                                UART_BUSY <= 1; 
-                                //data_tx <= {1'b1,7'b0000000,in_WEIGHT[24:24],1'b0,1'b1,in_WEIGHT[23:16],1'b0,1'b1,in_WEIGHT[15:8],1'b0,1'b1,in_WEIGHT[7:0],1'b0};
-                                
+    always @(posedge  in_CLK)
+    begin
+            case(state)
+                IDLE    :   begin
+                                counter <= 0; 
+                                bit_count <= 0; 
+                                slow_clk<=0; 
+                                UART_BUSY <=0; 
+                                //op_data <= 1; //IDLE high 
+                                if((in_data_good == 1) && (UART_BUSY == 0))
+                                begin
+                                    state <= SEND_DATA;
+                                    UART_BUSY <= 1; 
+                                    data_tx <= {1'b1,7'b0000000,in_WEIGHT[24:24],1'b0,1'b1,in_WEIGHT[23:16],1'b0,1'b1,in_WEIGHT[15:8],1'b0,1'b1,in_WEIGHT[7:0],1'b0};  
+                                end
+                                else begin
+                                    state <= IDLE; 
+                                end
+                      
                             end
-                            else begin
-                                state <= IDLE; 
-                            end
-                            */
-                        end
                        
-            SEND_DATA    :   begin
-                                    /* if (counter < ticks_per_bit) 
-                                     begin
-                                        counter <= counter + 1;
-                                     end else 
+                SEND_DATA : begin
+                                if (counter < ticks_per_bit)
+                                    counter <= counter + 1;
+                                else 
                                     begin
                                         counter <=0;
                                         slow_clk <= ~slow_clk;
@@ -75,10 +74,10 @@ output reg op_data
                                         end
                                         if(bit_count == 40)
                                             state <= IDLE;
-                                 end */  
-                             end
-           // default : state <= IDLE; 
-            endcase
-
+                                    end   
+                            end
+            default : state <= IDLE; 
+        endcase
+    end
 endmodule
 

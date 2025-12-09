@@ -3,13 +3,13 @@
 # SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
 # IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
 # SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
-# Start of session at: Mon Dec  8 13:06:40 2025
-# Process ID: 18648
-# Current directory: D:/project_1_work_branch
-# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent20352 D:\project_1_work_branch\project_1.xpr
-# Log file: D:/project_1_work_branch/vivado.log
-# Journal file: D:/project_1_work_branch\vivado.jou
-# Running On        :EECE-L-KB211-05
+# Start of session at: Mon Dec  8 19:32:57 2025
+# Process ID: 5276
+# Current directory: C:/Users/bennerj4/EECE333_Project_Repo
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent22476 C:\Users\bennerj4\EECE333_Project_Repo\project_1.xpr
+# Log file: C:/Users/bennerj4/EECE333_Project_Repo/vivado.log
+# Journal file: C:/Users/bennerj4/EECE333_Project_Repo\vivado.jou
+# Running On        :EECE-L-KB213-01
 # Platform          :Windows Server 2016 or Windows 10
 # Operating System  :26100
 # Processor Detail  :Intel(R) Core(TM) i7-14700
@@ -19,10 +19,10 @@
 # Host memory       :34031 MB
 # Swap memory       :5100 MB
 # Total Virtual     :39131 MB
-# Available Virtual :30366 MB
+# Available Virtual :26216 MB
 #-----------------------------------------------------------
 start_gui
-open_project D:/project_1_work_branch/project_1.xpr
+open_project C:/Users/bennerj4/EECE333_Project_Repo/project_1.xpr
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:kc705:part0:1.6 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kc705/1.6/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.6 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.6/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:kcu105:part0:1.7 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/kcu105/1.7/board.xml as part xcku040-ffva1156-2-e specified in board_part file is either invalid or not available
@@ -92,845 +92,148 @@ WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216:part0:2.0 availab
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu216ld/production/2.0/board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670:part0:2.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670/2.0/board.xml as part xczu67dr-fsve1156-2-i specified in board_part file is either invalid or not available
 WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at C:/Xilinx/Vivado/2024.1/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zcu670ld/1.0/board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
-INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/project_1_work_branch/project_1.gen/sources_1'.
+INFO: [Project 1-313] Project file moved from 'D:/project_1_work_branch' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/bennerj4/EECE333_Project_Repo/project_1.gen/sources_1'.
+WARNING: [filemgmt 56-3] IPUserFilesDir: Could not find the directory 'C:/Users/bennerj4/EECE333_Project_Repo/project_1.ip_user_files'.
 Scanning sources...
 Finished scanning sources
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
-open_project: Time (s): cpu = 00:00:18 ; elapsed = 00:00:11 . Memory (MB): peak = 1597.496 ; gain = 497.117
+open_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:07 . Memory (MB): peak = 1593.699 ; gain = 459.785
 update_compile_order -fileset sources_1
-reset_run synth_1
-INFO: [Project 1-1161] Replacing file D:/project_1_work_branch/project_1.srcs/utils_1/imports/synth_1/Proj_Code.dcp with file D:/project_1_work_branch/project_1.runs/synth_1/Proj_Code.dcp
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:10:19 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:10:19 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
+update_compile_order -fileset sources_1
+WARNING: [Common 17-9] Error reading message records.
+cking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\Proj_Code.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
 ERROR: [Common 17-180] Spawn failed: No error
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-[Mon Dec  8 13:11:26 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:11:26 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-ERROR: [Common 17-39] 'launch_runs' failed due to earlier errors.
 reset_run synth_1
 WARNING: [Vivado 12-1017] Problems encountered:
-1. Failed to delete one or more files in run directory D:/project_1_work_branch/project_1.runs/synth_1
+1. Failed to delete one or more files in run directory C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1
 
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
 launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:11:53 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:11:53 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-open_hw_manager
-connect_hw_server -allow_non_jtag
-INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
-INFO: [Labtools 27-2222] Launching hw_server...
-INFO: [Labtools 27-2221] Launch Output:
+[Mon Dec  8 19:35:58 2025] Launched synth_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1/runme.log
+[Mon Dec  8 19:35:58 2025] Launched impl_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/impl_1/runme.log
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\Proj_Code.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+ERROR: [Common 17-180] Spawn failed: No error
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1
 
-****** Xilinx hw_server v2024.1.0
-  **** Build date : Mar  6 2024 at 20:50:54
-    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+launch_runs impl_1 -to_step write_bitstream -jobs 28
+[Mon Dec  8 19:37:23 2025] Launched synth_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1/runme.log
+[Mon Dec  8 19:37:23 2025] Launched impl_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/impl_1/runme.log
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\Proj_Code.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+ERROR: [Common 17-180] Spawn failed: No error
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1
 
+launch_runs impl_1 -to_step write_bitstream -jobs 28
+[Mon Dec  8 19:38:10 2025] Launched synth_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1/runme.log
+[Mon Dec  8 19:38:10 2025] Launched impl_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/impl_1/runme.log
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\Proj_Code.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+ERROR: [Common 17-180] Spawn failed: No error
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1
 
-INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
-INFO: [Labtools 27-3417] Launching cs_server...
-INFO: [Labtools 27-2221] Launch Output:
+launch_runs impl_1 -to_step write_bitstream -jobs 28
+[Mon Dec  8 19:38:49 2025] Launched synth_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1/runme.log
+[Mon Dec  8 19:38:49 2025] Launched impl_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/impl_1/runme.log
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\Proj_Code.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+ERROR: [Common 17-180] Spawn failed: No error
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1
 
-
-******** Xilinx cs_server v2024.1.0
-  ****** Build date   : Mar 08 2024-16:00:37
-    **** Build number : 2024.1.1709942437
-      ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
-      ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
-
-
-
-connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:05 . Memory (MB): peak = 1654.633 ; gain = 0.000
-open_hw_target
-INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292710099A
-current_hw_device [get_hw_devices xc7a100t_0]
-refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
-INFO: [Labtools 27-1435] Device xc7a100t (JTAG device index = 0) is not programmed (DONE status = 0).
+update_compile_order -fileset sources_1
+launch_runs impl_1 -to_step write_bitstream -jobs 28
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\Proj_Code.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+[Mon Dec  8 19:39:38 2025] Launched synth_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1/runme.log
+[Mon Dec  8 19:39:38 2025] Launched impl_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/impl_1/runme.log
+ERROR: [Common 17-180] Spawn failed: No error
 open_run impl_1
 INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\Proj_Code.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
 INFO: [Device 21-9227] Part: xc7a100tcsg324-1 does not have CEAM library.
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2087.805 ; gain = 0.000
+ERROR: [Common 17-180] Spawn failed: No error
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1999.730 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 510 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 WARNING: [Netlist 29-101] Netlist 'Proj_Code' is not ideal for floorplanning, since the cellview 'Generate_Cal_Val' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
 INFO: [Project 1-479] Netlist was created with Vivado 2024.1
 INFO: [Project 1-570] Preparing netlist for logic optimization
-Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2175.738 ; gain = 0.129
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2093.859 ; gain = 0.000
 INFO: [Timing 38-478] Restoring timing data from binary archive.
 INFO: [Timing 38-479] Binary timing data restore complete.
 INFO: [Project 1-856] Restoring constraints from binary archive.
 INFO: [Project 1-853] Binary constraint restore complete.
 INFO: [Designutils 20-5722] Start Reading Physical Databases.
 Reading placement.
-Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2792.617 ; gain = 0.000
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2697.363 ; gain = 0.000
 Reading placer database...
-Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2792.617 ; gain = 0.000
-Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.069 . Memory (MB): peak = 2792.617 ; gain = 0.000
-Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2792.617 ; gain = 0.000
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2697.363 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.070 . Memory (MB): peak = 2697.363 ; gain = 0.000
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2697.363 ; gain = 0.000
 Reading routing.
-Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.028 . Memory (MB): peak = 2792.617 ; gain = 0.000
-Read Physdb Files: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.113 . Memory (MB): peak = 2792.617 ; gain = 0.000
+Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.028 . Memory (MB): peak = 2697.363 ; gain = 0.000
+Read Physdb Files: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.115 . Memory (MB): peak = 2697.363 ; gain = 0.000
 Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
-Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.113 . Memory (MB): peak = 2792.617 ; gain = 0.000
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2792.617 ; gain = 0.000
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.115 . Memory (MB): peak = 2697.363 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2697.363 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-open_run: Time (s): cpu = 00:00:11 ; elapsed = 00:00:11 . Memory (MB): peak = 2938.516 ; gain = 1238.934
-CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
-set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
-set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
-set_property PROGRAM.FILE {D:/project_1_work_branch/project_1.runs/impl_1/Proj_Code.bit} [get_hw_devices xc7a100t_0]
-program_hw_devices [get_hw_devices xc7a100t_0]
-INFO: [Labtools 27-3164] End of startup status: HIGH
-refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
-INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
-ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210292710099A
-INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292710099A
-INFO: [Labtools 27-1435] Device xc7a100t (JTAG device index = 0) is not programmed (DONE status = 0).
-WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
-set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
-set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
-set_property PROGRAM.FILE {D:/project_1_work_branch/project_1.runs/impl_1/Proj_Code.bit} [get_hw_devices xc7a100t_0]
-program_hw_devices [get_hw_devices xc7a100t_0]
-INFO: [Labtools 27-3164] End of startup status: HIGH
-refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
-INFO: [Labtools 27-1434] Device xc7a100t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-reset_run synth_1
-ERROR: [Common 17-180] Spawn failed: No error
-INFO: [Project 1-1161] Replacing file D:/project_1_work_branch/project_1.srcs/utils_1/imports/synth_1/Proj_Code.dcp with file D:/project_1_work_branch/project_1.runs/synth_1/Proj_Code.dcp
-ERROR: [Common 17-39] 'reset_runs' failed due to earlier errors.
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:36:05 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:36:05 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210292710099A
-INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292710099A
-INFO: [Labtools 27-1435] Device xc7a100t (JTAG device index = 0) is not programmed (DONE status = 0).
-WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:37:09 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:37:09 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210292710099A
-INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210292710099A
-INFO: [Labtools 27-1435] Device xc7a100t (JTAG device index = 0) is not programmed (DONE status = 0).
-WARNING: [Labtoolstcl 44-129] No matching hw_ila_data was found.
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:38:31 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:38:31 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
+open_run: Time (s): cpu = 00:00:14 ; elapsed = 00:00:09 . Memory (MB): peak = 2839.262 ; gain = 1200.211
+ERROR: [Common 17-39] 'open_run' failed due to earlier errors.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\Proj_Code.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
 ERROR: [Common 17-180] Spawn failed: No error
 reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:40:22 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:40:22 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-close_design
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-reset_run synth_1
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-39] 'reset_runs' failed due to earlier errors.
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:41:33 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:41:33 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:42:36 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:42:36 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-reset_run impl_1
-INFO: [Common 17-41] Interrupt caught. Command should exit soon.
-INFO: [Common 17-344] 'reset_runs' was cancelled
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-reset_run synth_1
-INFO: [Project 1-1161] Replacing file D:/project_1_work_branch/project_1.srcs/utils_1/imports/synth_1/Proj_Code.dcp with file D:/project_1_work_branch/project_1.runs/synth_1/Proj_Code.dcp
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-39] 'reset_runs' failed due to earlier errors.
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:44:26 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:44:26 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-close_hw_manager
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-reset_run synth_1
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-39] 'reset_runs' failed due to earlier errors.
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:46:52 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:46:52 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:48:32 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:48:32 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:51:19 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:51:19 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-reset_run synth_1
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-ERROR: [Common 17-39] 'reset_runs' failed due to earlier errors.
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:51:56 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:51:56 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-synth_design -top Proj_Code -part xc7a100tcsg324-1 -lint 
-Command: synth_design -top Proj_Code -part xc7a100tcsg324-1 -lint
-Starting synth_design
-Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
-INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
-INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
-INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 14924
----------------------------------------------------------------------------------
-Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2999.277 ; gain = 0.000
----------------------------------------------------------------------------------
-Clean up Linter database...
-INFO: [Synth 8-6157] synthesizing module 'Proj_Code' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Proj_Code.sv:31]
-INFO: [Synth 8-6157] synthesizing module 'Read_HX711' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Read_HX711.sv:1]
-INFO: [Synth 8-155] case statement is not full and has no default [D:/project_1_work_branch/project_1.srcs/sources_1/new/Read_HX711.sv:28]
-INFO: [Synth 8-6155] done synthesizing module 'Read_HX711' (1#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Read_HX711.sv:1]
-INFO: [Synth 8-6157] synthesizing module 'Get_Cal_Tare' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Get_Cal_Tare.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'debounce' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:90]
-INFO: [Synth 8-6157] synthesizing module 'clock_div' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:67]
-INFO: [Synth 8-6155] done synthesizing module 'clock_div' (2#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:67]
-INFO: [Synth 8-6157] synthesizing module 'my_dff' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:80]
-INFO: [Synth 8-6155] done synthesizing module 'my_dff' (3#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:80]
-INFO: [Synth 8-6155] done synthesizing module 'debounce' (4#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:90]
-INFO: [Synth 8-6155] done synthesizing module 'Get_Cal_Tare' (5#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Get_Cal_Tare.sv:23]
-INFO: [Synth 8-6157] synthesizing module 'Generate_Cal_Val' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Generate_Cal_Val.sv:24]
-INFO: [Synth 8-6155] done synthesizing module 'Generate_Cal_Val' (6#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Generate_Cal_Val.sv:24]
-INFO: [Synth 8-6157] synthesizing module 'Seven_Seg_Driver' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Seven_Seg_Driver.sv:31]
-INFO: [Synth 8-6155] done synthesizing module 'Seven_Seg_Driver' (7#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Seven_Seg_Driver.sv:31]
-ERROR: [Synth 8-439] module 'UART_Driver' not found [D:/project_1_work_branch/project_1.srcs/sources_1/new/Proj_Code.sv:54]
-ERROR: [Synth 8-6156] failed synthesizing module 'Proj_Code' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Proj_Code.sv:31]
----------------------------------------------------------------------------------
-Finished Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2999.277 ; gain = 0.000
----------------------------------------------------------------------------------
-synthesize failed
-INFO: [Common 17-83] Releasing license: Synthesis
-21 Infos, 0 Warnings, 0 Critical Warnings and 2 Errors encountered.
-synth_design completed successfully
-ERROR: [Common 17-39] 'synth_design' failed due to earlier errors.
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:53:02 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:53:02 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-reset_run synth_1
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-update_compile_order -fileset sources_1
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-ERROR: [Vivado 12-4756] Launch of runs aborted due to earlier errors while preparing sub-designs for run execution.
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:54:14 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:54:14 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-reset_run synth_1
-INFO: [Project 1-1161] Replacing file D:/project_1_work_branch/project_1.srcs/utils_1/imports/synth_1/Proj_Code.dcp with file D:/project_1_work_branch/project_1.runs/synth_1/Proj_Code.dcp
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-[Mon Dec  8 13:55:56 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:55:56 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-ERROR: [Common 17-39] 'launch_runs' failed due to earlier errors.
-reset_run synth_1
+INFO: [Project 1-1161] Replacing file C:/Users/bennerj4/EECE333_Project_Repo/project_1.srcs/utils_1/imports/synth_1/Proj_Code.dcp with file C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1/Proj_Code.dcp
 WARNING: [Vivado 12-1017] Problems encountered:
-1. PID not specified
+1. Failed to delete one or more files in run directory C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1
 
 launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 13:56:02 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:56:02 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-open_run impl_1
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2999.277 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 510 Unisim elements for replacement
-INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
-WARNING: [Netlist 29-101] Netlist 'Proj_Code' is not ideal for floorplanning, since the cellview 'Generate_Cal_Val' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
-INFO: [Project 1-479] Netlist was created with Vivado 2024.1
-INFO: [Project 1-570] Preparing netlist for logic optimization
-Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2999.277 ; gain = 0.000
-INFO: [Timing 38-478] Restoring timing data from binary archive.
-INFO: [Timing 38-479] Binary timing data restore complete.
-INFO: [Project 1-856] Restoring constraints from binary archive.
-INFO: [Project 1-853] Binary constraint restore complete.
-INFO: [Designutils 20-5722] Start Reading Physical Databases.
-Reading placement.
-Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 3202.793 ; gain = 0.000
-Reading placer database...
-Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 3202.793 ; gain = 0.000
-Read PlaceDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.067 . Memory (MB): peak = 3202.793 ; gain = 0.000
-Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3202.793 ; gain = 0.000
-Reading routing.
-Read RouteStorage: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 3202.793 ; gain = 0.000
-Read Physdb Files: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.101 . Memory (MB): peak = 3202.793 ; gain = 0.000
-Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
-Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.101 . Memory (MB): peak = 3202.793 ; gain = 0.000
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3202.793 ; gain = 0.000
-INFO: [Project 1-111] Unisim Transformation Summary:
-No Unisim elements were transformed.
-
-open_run: Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 3250.512 ; gain = 251.234
-CRITICAL WARNING: [Timing 38-282] The design failed to meet the timing requirements. Please see the timing summary report for details on the timing violations.
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
+[Mon Dec  8 19:48:03 2025] Launched synth_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1/runme.log
+[Mon Dec  8 19:48:03 2025] Launched impl_1...
+Run output will be captured here: C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/impl_1/runme.log
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\Proj_Code.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\bennerj4\EECE333_Project_Repo\project_1.srcs\sources_1\new\UART.sv:]
 ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-update_compile_order -fileset sources_1
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-reset_run synth_1
-INFO: [Project 1-1161] Replacing file D:/project_1_work_branch/project_1.srcs/utils_1/imports/synth_1/Proj_Code.dcp with file D:/project_1_work_branch/project_1.runs/synth_1/Proj_Code.dcp
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-[Mon Dec  8 13:58:59 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 13:58:59 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-reset_run synth_1
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-39] 'reset_runs' failed due to earlier errors.
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 14:00:18 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 14:00:18 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28 -scripts_only
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28 -scripts_only
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28 -scripts_only
-close_design
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28 -scripts_only
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 14:01:49 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 14:01:49 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28 -scripts_only
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 14:04:16 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 14:04:16 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 14:05:36 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 14:05:36 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 28
-[Mon Dec  8 14:06:58 2025] Launched synth_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/synth_1/runme.log
-[Mon Dec  8 14:06:58 2025] Launched impl_1...
-Run output will be captured here: D:/project_1_work_branch/project_1.runs/impl_1/runme.log
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\UART.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Generate_Cal_Val.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Proj_Code.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [D:\project_1_work_branch\project_1.srcs\sources_1\new\Get_Cal_Tare.sv:]
-exit
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-180] Spawn failed: No error
-ERROR: [Common 17-39] 'stop_gui' failed due to earlier errors.
-INFO: [Common 17-206] Exiting Vivado at Mon Dec  8 14:09:24 2025...

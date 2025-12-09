@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='D:/project_1_work_branch/project_1.runs/impl_1'
+HD_PWD='C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

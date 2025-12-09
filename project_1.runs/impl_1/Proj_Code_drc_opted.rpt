@@ -1,0 +1,74 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Mon Dec  8 19:49:05 2025
+| Host         : EECE-L-KB213-01 running 64-bit major release  (build 9200)
+| Command      : report_drc -file Proj_Code_drc_opted.rpt -pb Proj_Code_drc_opted.pb -rpx Proj_Code_drc_opted.rpx
+| Design       : Proj_Code
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max violations: <unlimited>
+             Violations found: 3
++-------------+----------+-------------------------------------------------------------+------------+
+| Rule        | Severity | Description                                                 | Violations |
++-------------+----------+-------------------------------------------------------------+------------+
+| CFGBVS-1    | Warning  | Missing CFGBVS and CONFIG_VOLTAGE Design Properties         | 1          |
+| PLHOLDVIO-2 | Warning  | Non-Optimal connections which could lead to hold violations | 2          |
++-------------+----------+-------------------------------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+CFGBVS-1#1 Warning
+Missing CFGBVS and CONFIG_VOLTAGE Design Properties  
+Neither the CFGBVS nor CONFIG_VOLTAGE voltage property is set in the current_design.  Configuration bank voltage select (CFGBVS) must be set to VCCO or GND, and CONFIG_VOLTAGE must be set to the correct configuration voltage, in order to determine the I/O voltage support for the pins in bank 0.  It is suggested to specify these either using the 'Edit Device Properties' function in the GUI or directly in the XDC file using the following syntax:
+
+ set_property CFGBVS value1 [current_design]
+ #where value1 is either VCCO or GND
+
+ set_property CONFIG_VOLTAGE value2 [current_design]
+ #where value2 is the voltage provided to configuration bank 0
+
+Refer to the device configuration user guide for more information.
+Related violations: <none>
+
+PLHOLDVIO-2#1 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT T1/db1/d0/TARE_VAL[23]_i_1 is driving clock pin of 24 cells. This could lead to large hold time violations. Involved cells are:
+T1/TARE_VAL_reg[0], T1/TARE_VAL_reg[10], T1/TARE_VAL_reg[11],
+T1/TARE_VAL_reg[12], T1/TARE_VAL_reg[13], T1/TARE_VAL_reg[14],
+T1/TARE_VAL_reg[15], T1/TARE_VAL_reg[16], T1/TARE_VAL_reg[17],
+T1/TARE_VAL_reg[18], T1/TARE_VAL_reg[19], T1/TARE_VAL_reg[1],
+T1/TARE_VAL_reg[20], T1/TARE_VAL_reg[21], T1/TARE_VAL_reg[22]
+ (the first 15 of 24 listed)
+Related violations: <none>
+
+PLHOLDVIO-2#2 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT T1/db2/d0/CALIBRATE_VAL[23]_i_1 is driving clock pin of 24 cells. This could lead to large hold time violations. Involved cells are:
+T1/CALIBRATE_VAL_reg[0], T1/CALIBRATE_VAL_reg[10],
+T1/CALIBRATE_VAL_reg[11], T1/CALIBRATE_VAL_reg[12],
+T1/CALIBRATE_VAL_reg[13], T1/CALIBRATE_VAL_reg[14],
+T1/CALIBRATE_VAL_reg[15], T1/CALIBRATE_VAL_reg[16],
+T1/CALIBRATE_VAL_reg[17], T1/CALIBRATE_VAL_reg[18],
+T1/CALIBRATE_VAL_reg[19], T1/CALIBRATE_VAL_reg[1],
+T1/CALIBRATE_VAL_reg[20], T1/CALIBRATE_VAL_reg[21],
+T1/CALIBRATE_VAL_reg[22] (the first 15 of 24 listed)
+Related violations: <none>
+
+

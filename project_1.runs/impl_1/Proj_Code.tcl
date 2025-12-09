@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "D:/project_1_work_branch/project_1.runs/impl_1/Proj_Code.tcl"
+  variable script "C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/impl_1/Proj_Code.tcl"
   variable category "vivado_impl"
 }
 
@@ -97,9 +97,6 @@ proc step_failed { step } {
 OPTRACE "impl_1" END { }
 }
 
-set_msg_config -id {Common 17-41} -limit 10000000
-set_msg_config -id {Synth 8-256} -limit 10000
-set_msg_config -id {Synth 8-638} -limit 10000
 
 OPTRACE "impl_1" START { ROLLUP_1 }
 OPTRACE "Phase: Init Design" START { ROLLUP_AUTO }
@@ -108,8 +105,6 @@ set ACTIVE_STEP init_design
 set rc [catch {
   create_msg_db init_design.pb
   set_param chipscope.maxJobs 7
-  set_param checkpoint.writeSynthRtdsInDcp 1
-  set_param xicom.use_bs_reader 1
   set_param runs.launchOptions { -jobs 28  }
 OPTRACE "create in-memory project" START { }
   create_project -in_memory -part xc7a100tcsg324-1
@@ -117,15 +112,15 @@ OPTRACE "create in-memory project" START { }
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property webtalk.parent_dir D:/project_1_work_branch/project_1.cache/wt [current_project]
-  set_property parent.project_path D:/project_1_work_branch/project_1.xpr [current_project]
-  set_property ip_output_repo D:/project_1_work_branch/project_1.cache/ip [current_project]
+  set_property webtalk.parent_dir C:/Users/bennerj4/EECE333_Project_Repo/project_1.cache/wt [current_project]
+  set_property parent.project_path C:/Users/bennerj4/EECE333_Project_Repo/project_1.xpr [current_project]
+  set_property ip_output_repo C:/Users/bennerj4/EECE333_Project_Repo/project_1.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet D:/project_1_work_branch/project_1.runs/synth_1/Proj_Code.dcp
+  add_files -quiet C:/Users/bennerj4/EECE333_Project_Repo/project_1.runs/synth_1/Proj_Code.dcp
 OPTRACE "read constraints: implementation" START { }
-  read_xdc D:/project_1_work_branch/project_1.srcs/constrs_1/new/Constraints.xdc
+  read_xdc C:/Users/bennerj4/EECE333_Project_Repo/project_1.srcs/constrs_1/new/Constraints.xdc
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }

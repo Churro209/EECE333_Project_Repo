@@ -1,0 +1,7 @@
++====================+===================+============================+
+| Launch Setup Clock | Launch Hold Clock | Pin                        |
++====================+===================+============================+
+| sys_clk_pin        | sys_clk_pin       | S1/active_segment_reg[3]/D |
+| sys_clk_pin        | sys_clk_pin       | S1/active_segment_reg[2]/D |
+| sys_clk_pin        | sys_clk_pin       | S1/active_segment_reg[0]/D |
++--------------------+-------------------+----------------------------+
