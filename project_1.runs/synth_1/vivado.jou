@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Dec  8 14:07:05 2025
+# Process ID: 3048
+# Current directory: D:/project_1_work_branch/project_1.runs/synth_1
+# Command line: vivado.exe -log Proj_Code.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Proj_Code.tcl
+# Log file: D:/project_1_work_branch/project_1.runs/synth_1/Proj_Code.vds
+# Journal file: D:/project_1_work_branch/project_1.runs/synth_1\vivado.jou
+# Running On        :EECE-L-KB211-05
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26100
+# Processor Detail  :Intel(R) Core(TM) i7-14700
+# CPU Frequency     :2112 MHz
+# CPU Physical cores:20
+# CPU Logical cores :28
+# Host memory       :34031 MB
+# Swap memory       :5100 MB
+# Total Virtual     :39131 MB
+# Available Virtual :26028 MB
+#-----------------------------------------------------------
+source Proj_Code.tcl -notrace

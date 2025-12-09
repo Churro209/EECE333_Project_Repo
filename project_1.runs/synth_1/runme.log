@@ -1,0 +1,59 @@
+
+*** Running vivado
+    with args -log Proj_Code.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Proj_Code.tcl
+
+
+
+****** Vivado v2024.1 (64-bit)
+  **** SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+  **** IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+  **** SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+  **** Start of session at: Mon Dec  8 14:07:05 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source Proj_Code.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental D:/project_1_work_branch/project_1.srcs/utils_1/imports/synth_1/Proj_Code.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/project_1_work_branch/project_1.srcs/utils_1/imports/synth_1/Proj_Code.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top Proj_Code -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Device 21-9227] Part: xc7a100tcsg324-1 does not have CEAM library.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 8000
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1383.633 ; gain = 448.289
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'Proj_Code' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Proj_Code.sv:31]
+INFO: [Synth 8-6157] synthesizing module 'Read_HX711' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Read_HX711.sv:1]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/project_1_work_branch/project_1.srcs/sources_1/new/Read_HX711.sv:28]
+INFO: [Synth 8-6155] done synthesizing module 'Read_HX711' (0#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Read_HX711.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'Get_Cal_Tare' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Get_Cal_Tare.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'debounce' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:90]
+INFO: [Synth 8-6157] synthesizing module 'clock_div' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:67]
+INFO: [Synth 8-6155] done synthesizing module 'clock_div' (0#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:67]
+INFO: [Synth 8-6157] synthesizing module 'my_dff' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:80]
+INFO: [Synth 8-6155] done synthesizing module 'my_dff' (0#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:80]
+INFO: [Synth 8-6155] done synthesizing module 'debounce' (0#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Debounce.sv:90]
+INFO: [Synth 8-6155] done synthesizing module 'Get_Cal_Tare' (0#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Get_Cal_Tare.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'Generate_Cal_Val' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Generate_Cal_Val.sv:24]
+INFO: [Synth 8-6155] done synthesizing module 'Generate_Cal_Val' (0#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Generate_Cal_Val.sv:24]
+INFO: [Synth 8-6157] synthesizing module 'Seven_Seg_Driver' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Seven_Seg_Driver.sv:31]
+INFO: [Synth 8-6155] done synthesizing module 'Seven_Seg_Driver' (0#1) [D:/project_1_work_branch/project_1.srcs/sources_1/new/Seven_Seg_Driver.sv:31]
+ERROR: [Synth 8-439] module 'UART_Driver' not found [D:/project_1_work_branch/project_1.srcs/sources_1/new/Proj_Code.sv:54]
+ERROR: [Synth 8-6156] failed synthesizing module 'Proj_Code' [D:/project_1_work_branch/project_1.srcs/sources_1/new/Proj_Code.sv:31]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1493.531 ; gain = 558.188
+---------------------------------------------------------------------------------
+RTL Elaboration failed
+INFO: [Common 17-83] Releasing license: Synthesis
+27 Infos, 0 Warnings, 0 Critical Warnings and 3 Errors encountered.
+synth_design failed
+ERROR: [Common 17-69] Command failed: Synthesis failed - please see the console or run log file for details
+INFO: [Common 17-206] Exiting Vivado at Mon Dec  8 14:07:18 2025...
