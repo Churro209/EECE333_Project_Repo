@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date         : Tue Dec  9 13:29:43 2025
+| Date         : Wed Dec 10 20:37:45 2025
 | Host         : EECE-L-KB211-05 running 64-bit major release  (build 9200)
 | Command      : report_methodology -file Proj_Code_methodology_drc_routed.rpt -pb Proj_Code_methodology_drc_routed.pb -rpx Proj_Code_methodology_drc_routed.rpx
 | Design       : Proj_Code
@@ -23,13 +23,13 @@ Table of Contents
           Floorplan: design_1
       Design limits: <entire design considered>
              Max violations: <unlimited>
-             Violations found: 99
+             Violations found: 100
 +-----------+------------------+-------------------------------+------------+
 | Rule      | Severity         | Description                   | Violations |
 +-----------+------------------+-------------------------------+------------+
 | TIMING-17 | Critical Warning | Non-clocked sequential cell   | 52         |
 | TIMING-16 | Warning          | Large setup violation         | 29         |
-| TIMING-18 | Warning          | Missing input or output delay | 18         |
+| TIMING-18 | Warning          | Missing input or output delay | 19         |
 +-----------+------------------+-------------------------------+------------+
 
 2. REPORT DETAILS
@@ -296,147 +296,147 @@ Related violations: <none>
 
 TIMING-16#1 Warning
 Large setup violation  
-There is a large setup violation of -130.221 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[0]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -129.666 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[0]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#2 Warning
 Large setup violation  
-There is a large setup violation of -130.396 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[1]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -129.841 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[1]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#3 Warning
 Large setup violation  
-There is a large setup violation of -130.513 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[2]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -129.958 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[2]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#4 Warning
 Large setup violation  
-There is a large setup violation of -130.577 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[3]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.022 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[3]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#5 Warning
 Large setup violation  
-There is a large setup violation of -130.702 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[4]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.146 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[4]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#6 Warning
 Large setup violation  
-There is a large setup violation of -130.722 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[6]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.166 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[6]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#7 Warning
 Large setup violation  
-There is a large setup violation of -130.798 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[7]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.242 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[7]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#8 Warning
 Large setup violation  
-There is a large setup violation of -130.806 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[5]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.250 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[5]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#9 Warning
 Large setup violation  
-There is a large setup violation of -130.821 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[8]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.264 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[8]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#10 Warning
 Large setup violation  
-There is a large setup violation of -130.841 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[10]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.284 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[10]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#11 Warning
 Large setup violation  
-There is a large setup violation of -130.917 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[11]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.360 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[11]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#12 Warning
 Large setup violation  
-There is a large setup violation of -130.925 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[9]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.368 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[9]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#13 Warning
 Large setup violation  
-There is a large setup violation of -130.947 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[12]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.381 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[12]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#14 Warning
 Large setup violation  
-There is a large setup violation of -130.967 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[14]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.401 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[14]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#15 Warning
 Large setup violation  
-There is a large setup violation of -131.043 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[15]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.477 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[15]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#16 Warning
 Large setup violation  
-There is a large setup violation of -131.051 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[13]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.485 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[13]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#17 Warning
 Large setup violation  
-There is a large setup violation of -131.062 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[16]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.499 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[16]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#18 Warning
 Large setup violation  
-There is a large setup violation of -131.082 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[18]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.519 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[18]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#19 Warning
 Large setup violation  
-There is a large setup violation of -131.158 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[19]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.595 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[19]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#20 Warning
 Large setup violation  
-There is a large setup violation of -131.166 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[17]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.603 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[17]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#21 Warning
 Large setup violation  
-There is a large setup violation of -131.178 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[20]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.617 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[20]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#22 Warning
 Large setup violation  
-There is a large setup violation of -131.198 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[22]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.637 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[22]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#23 Warning
 Large setup violation  
-There is a large setup violation of -131.274 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[23]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.713 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[23]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#24 Warning
 Large setup violation  
-There is a large setup violation of -131.282 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[21]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.721 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[21]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#25 Warning
 Large setup violation  
-There is a large setup violation of -131.293 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[24]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -130.735 ns between G1/big_raw_reg[1]/C (clocked by sys_clk_pin) and G1/big_calibrated_output_reg[24]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#26 Warning
 Large setup violation  
-There is a large setup violation of -5.493 ns between G1/big_calibrated_output_reg[24]/C (clocked by sys_clk_pin) and S1/active_segment_reg[0]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.619 ns between G1/big_calibrated_output_reg[19]/C (clocked by sys_clk_pin) and S1/active_segment_reg[3]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#27 Warning
 Large setup violation  
-There is a large setup violation of -5.625 ns between G1/big_calibrated_output_reg[24]/C (clocked by sys_clk_pin) and S1/active_segment_reg[3]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.669 ns between G1/big_calibrated_output_reg[19]/C (clocked by sys_clk_pin) and S1/active_segment_reg[0]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#28 Warning
 Large setup violation  
-There is a large setup violation of -5.724 ns between G1/big_calibrated_output_reg[24]/C (clocked by sys_clk_pin) and S1/active_segment_reg[2]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.910 ns between G1/big_calibrated_output_reg[19]/C (clocked by sys_clk_pin) and S1/active_segment_reg[1]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#29 Warning
 Large setup violation  
-There is a large setup violation of -5.789 ns between G1/big_calibrated_output_reg[24]/C (clocked by sys_clk_pin) and S1/active_segment_reg[1]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -6.091 ns between G1/big_calibrated_output_reg[19]/C (clocked by sys_clk_pin) and S1/active_segment_reg[2]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-18#1 Warning
@@ -527,6 +527,11 @@ Related violations: <none>
 TIMING-18#18 Warning
 Missing input or output delay  
 An output delay is missing on SEG[7] relative to the rising and/or falling clock edge(s) of sys_clk_pin.
+Related violations: <none>
+
+TIMING-18#19 Warning
+Missing input or output delay  
+An output delay is missing on Uart_Data_out relative to the rising and/or falling clock edge(s) of sys_clk_pin.
 Related violations: <none>
 
 

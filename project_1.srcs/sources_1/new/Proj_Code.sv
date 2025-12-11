@@ -50,8 +50,6 @@ output Uart_Data_out // UART data out
     Get_Cal_Tare T1(.CLK(CLK100MHZ),.RAWSTRAIN(testData),.data_good(data_good),.TARE_BUTTON(BTNU),.CAL_BUTTON(BTNC),.CALIBRATE_VAL(calibrate_val),.TARE_VAL(tare_val));
     Generate_Cal_Val G1(.clk(CLK100MHZ),.TARE(tare_val),.CALIBRATE_VAL(calibrate_val),.RAW_VAL(testData),.CALIBRATED_OUTPUT(weight),.DP_LOC(DP));   
     Seven_Seg_Driver S1(.CLK(CLK100MHZ),.SIGNED_INT_DISPLAY(weight),.segment(SEG),.anode(AN),.in(DP));   
-    //assign weight = 24'b101010101010101010101010;
-   
     UART_Driver Uart(.in_CLK(CLK100MHZ), .in_WEIGHT(weight), .in_data_good(data_good), .op_data(Uart_Data_out)); 
     //assign LED = testData[23:8];
 endmodule

@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date         : Tue Dec  9 13:28:35 2025
+| Date         : Wed Dec 10 20:36:43 2025
 | Host         : EECE-L-KB211-05 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file Proj_Code_utilization_synth.rpt -pb Proj_Code_utilization_synth.pb
 | Design       : Proj_Code
@@ -31,13 +31,13 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| Slice LUTs*             | 2098 |     0 |          0 |     63400 |  3.31 |
-|   LUT as Logic          | 2098 |     0 |          0 |     63400 |  3.31 |
+| Slice LUTs*             | 2137 |     0 |          0 |     63400 |  3.37 |
+|   LUT as Logic          | 2137 |     0 |          0 |     63400 |  3.37 |
 |   LUT as Memory         |    0 |     0 |          0 |     19000 |  0.00 |
-| Slice Registers         |  307 |     0 |          0 |    126800 |  0.24 |
-|   Register as Flip Flop |  307 |     0 |          0 |    126800 |  0.24 |
+| Slice Registers         |  366 |     0 |          0 |    126800 |  0.29 |
+|   Register as Flip Flop |  366 |     0 |          0 |    126800 |  0.29 |
 |   Register as Latch     |    0 |     0 |          0 |    126800 |  0.00 |
-| F7 Muxes                |    9 |     0 |          0 |     31700 |  0.03 |
+| F7 Muxes                |   11 |     0 |          0 |     31700 |  0.03 |
 | F8 Muxes                |    0 |     0 |          0 |     15850 |  0.00 |
 +-------------------------+------+-------+------------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
@@ -59,8 +59,8 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 | 0     |          Yes |           - |            - |
 | 0     |          Yes |           - |          Set |
 | 0     |          Yes |           - |        Reset |
-| 12    |          Yes |         Set |            - |
-| 295   |          Yes |       Reset |            - |
+| 13    |          Yes |         Set |            - |
+| 353   |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -149,18 +149,18 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT5     |  946 |                 LUT |
-| LUT4     |  655 |                 LUT |
-| CARRY4   |  501 |          CarryLogic |
-| FDRE     |  295 |        Flop & Latch |
-| LUT2     |  218 |                 LUT |
-| LUT6     |  197 |                 LUT |
-| LUT3     |  169 |                 LUT |
-| LUT1     |   64 |                 LUT |
+| LUT5     |  948 |                 LUT |
+| LUT4     |  657 |                 LUT |
+| CARRY4   |  509 |          CarryLogic |
+| FDRE     |  353 |        Flop & Latch |
+| LUT2     |  226 |                 LUT |
+| LUT6     |  215 |                 LUT |
+| LUT3     |  177 |                 LUT |
+| LUT1     |   66 |                 LUT |
 | OBUF     |   18 |                  IO |
 | OBUFT    |   16 |                  IO |
-| FDSE     |   12 |        Flop & Latch |
-| MUXF7    |    9 |               MuxFx |
+| FDSE     |   13 |        Flop & Latch |
+| MUXF7    |   11 |               MuxFx |
 | IBUF     |    4 |                  IO |
 | BUFG     |    1 |               Clock |
 +----------+------+---------------------+

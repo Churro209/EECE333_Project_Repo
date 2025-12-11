@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date         : Tue Dec  9 13:29:42 2025
+| Date         : Wed Dec 10 20:37:44 2025
 | Host         : EECE-L-KB211-05 running 64-bit major release  (build 9200)
 | Command      : report_drc -file Proj_Code_drc_routed.rpt -pb Proj_Code_drc_routed.pb -rpx Proj_Code_drc_routed.rpx
 | Design       : Proj_Code
@@ -55,7 +55,7 @@ Related violations: <none>
 
 PDRC-153#2 Warning
 Gated clock check  
-Net T1/db2/d0/CLK is a gated clock net sourced by a combinational pin T1/db2/d0/CALIBRATE_VAL[23]_i_1/O, cell T1/db2/d0/CALIBRATE_VAL[23]_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net T1/db2/d0/CLK is a gated clock net sourced by a combinational pin T1/db2/d0/CALIBRATE_VAL[23]_i_2/O, cell T1/db2/d0/CALIBRATE_VAL[23]_i_2. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PLHOLDVIO-2#1 Warning
@@ -71,7 +71,7 @@ Related violations: <none>
 
 PLHOLDVIO-2#2 Warning
 Non-Optimal connections which could lead to hold violations  
-A LUT T1/db2/d0/CALIBRATE_VAL[23]_i_1 is driving clock pin of 24 cells. This could lead to large hold time violations. Involved cells are:
+A LUT T1/db2/d0/CALIBRATE_VAL[23]_i_2 is driving clock pin of 24 cells. This could lead to large hold time violations. Involved cells are:
 T1/CALIBRATE_VAL_reg[0], T1/CALIBRATE_VAL_reg[10],
 T1/CALIBRATE_VAL_reg[11], T1/CALIBRATE_VAL_reg[12],
 T1/CALIBRATE_VAL_reg[13], T1/CALIBRATE_VAL_reg[14],
