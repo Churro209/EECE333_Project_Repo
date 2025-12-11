@@ -20,7 +20,19 @@
 // 
 //////////////////////////////////////////////////////////////////////////////////
 
+/*
+ARGUMENTS:
+clk: 100 MHz system clock
+TARE: measured tare value set in Get_Cal_Tare module
+CALIBRATE_VAL: measured Calibrated value set in Get_Cal_Tare module
+RAW_VAL: Read value from the HX711
+CALIBRATED_OUTPUT: signed calibrated magnitude ouput 
+DP_LOC: set the DP location on the seven segment display
 
+MODULE OVERVIEW:
+Set the signed magnitude output from tare value, raw value and calibrated value. 
+based on the module in 2024 Project tips.pptx file
+*/
 module Generate_Cal_Val(input clk,
 input signed [23:0] TARE,
 input signed [23:0] CALIBRATE_VAL,

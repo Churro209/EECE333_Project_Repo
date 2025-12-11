@@ -19,15 +19,16 @@
 // 
 //////////////////////////////////////////////////////////////////////////////////
 /*
-module top_module(input clk_100MHz,
-                  input [15:0]SW,
-                  output  [7:0]SEG,
-                  output  [7:0]AN
-    );
+ARGUMENTS:
+CLK: 100 MHz system clock
+SIGNED_INT_DISPLAY: signed magnitude to send to display
+segment: the 7 segment displays on the FPGA
+anode: anode attatched to the seven seg display on FPGA. 
+in: the Decimal point location on the seven seg display. 
 
-    signed_bcd_driver myBCDriver(clk_100MHz, {SW[15], 9'b000000000, SW[14:0]}, SEG, AN,SW[2:0]);
-endmodule*/
-
+MODULE OVERVIEW:
+Send the BCD value to the Seven segment display on the FPGA
+*/
 module Seven_Seg_Driver(input CLK,
                         input [24:0] SIGNED_INT_DISPLAY,
                         output reg [7:0]segment,

@@ -19,45 +19,6 @@
 // 
 //////////////////////////////////////////////////////////////////////////////////
 
-/*
-module Debounce(
-
-    );
-endmodule
-
-*/
-
-//////////////////////////////////////////////////////////////////////////////////
-// Company: 
-// Engineer: Josh Benner 
-// 
-// Create Date: 10/23/2025 01:30:21 PM
-// Design Name: 
-// Module Name: Lab4_code
-// Project Name: 
-// Target Devices: 
-// Tool Versions: 
-// Description: 
-// 
-// Dependencies: 
-// 
-// Revision:
-// Revision 0.01 - File Created
-// Additional Comments:
-// 
-//////////////////////////////////////////////////////////////////////////////////
-
-// top  module
-/*module top_Module(input CLK100MHZ, input BTNC,output reg LED16_B);
-wire out;
-debounce db1(.pb_1(BTNC),.clk(CLK100MHZ),.pb_out(out));
-
-// when output changes from high to low toggle led state
-always @(posedge out)
-LED16_B = ~LED16_B; 
-
-endmodule 
-*/
 
 /*
 turn the 100 MHz system clock into  400 Hz clk 

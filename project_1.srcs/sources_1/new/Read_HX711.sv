@@ -1,3 +1,20 @@
+/*
+ARGUMENTS:
+    clk: 100 MHz system clock
+    DATA_From_HX711_unbuff: raw data comming from the HX711 (JA[1]
+    PD_SCK (JA[2]) is the clock output that controls data flow
+    data_good after succesfully reading data from hx711 set  high
+    data_out this is the sampled data from hx711 in signed 2 form
+    
+    MODULE OVERVIEW:
+    Double buffer data line from the hx711 ( reduce chance of meta stability entering system)
+    while in IDLE state, wait for the DATA line from thehx711 to go low -> READ.
+    READ the 24 bits-> EXTRA
+    EXTRA: send an extra clock pulse to set gain to 128 -> LATCH
+    LATCH: set the output, data_good -> IDLE    
+*/
+
+
 module Read_HX711(
     input  wire clk,
     input  wire DATA_From_HX711_unbuff,
@@ -17,17 +34,17 @@ parameter CLKS_PER_HALF = 100;  // adjust for timing
 
 reg [23:0] shift_reg;
 
-// -------- Synchronize DATA line --------
+// Synchronize DATA line 
 always @(posedge clk) begin
     DATA_sync1 <= DATA_From_HX711_unbuff;
     DATA_sync2 <= DATA_sync1;
 end
 
-// -------- State Machine --------
+// State Machine 
 always @(posedge clk) begin
     case (STATE)
 
-        // ---------------- IDLE ----------------
+        //IDLE 
         IDLE: begin
             data_good <= 0;
             PD_SCK <= 0;
@@ -40,7 +57,7 @@ always @(posedge clk) begin
             end
         end
 
-        // ---------------- READ 24 BITS ----------------
+        // READ 24 BITS 
         READ: begin
             if (counter < CLKS_PER_HALF) begin
                 counter <= counter + 1;
@@ -60,7 +77,7 @@ always @(posedge clk) begin
             end
         end
 
-        // ----------- SEND EXTRA PULSES (GAIN SET) -----------
+        // SEND EXTRA PULSES (GAIN SET) 
         EXTRA: begin
             if (counter < CLKS_PER_HALF) begin
                 counter <= counter + 1;
@@ -75,13 +92,13 @@ always @(posedge clk) begin
             end
         end
 
-        // ---------------- OUTPUT CLEAN ----------------
+        // Set output,data good and return to idle
         LATCH: begin
             data_out <= shift_reg;   // still in 2's complement
             data_good <= 1;
             STATE <= IDLE;
         end
-
+        default : STATE <=  IDLE; 
     endcase
 end
 

@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date             : Wed Dec 10 20:37:46 2025
+| Date             : Wed Dec 10 23:02:56 2025
 | Host             : EECE-L-KB211-05 running 64-bit major release  (build 9200)
 | Command          : report_power -file Proj_Code_power_routed.rpt -pb Proj_Code_power_summary_routed.pb -rpx Proj_Code_power_routed.rpx
 | Design           : Proj_Code
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.110        |
+| Total On-Chip Power (W)  | 0.111        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.013        |
+| Dynamic (W)              | 0.014        |
 | Device Static (W)        | 0.097        |
 | Effective TJA (C/W)      | 4.6          |
 | Max Ambient (C)          | 84.5         |
@@ -53,16 +53,16 @@ Table of Contents
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
 | Clocks         |     0.003 |        3 |       --- |             --- |
-| Slice Logic    |    <0.001 |     3198 |       --- |             --- |
-|   LUT as Logic |    <0.001 |     2166 |     63400 |            3.42 |
+| Slice Logic    |    <0.001 |     3197 |       --- |             --- |
+|   LUT as Logic |    <0.001 |     2162 |     63400 |            3.41 |
 |   CARRY4       |    <0.001 |      509 |     15850 |            3.21 |
 |   Register     |    <0.001 |      366 |    126800 |            0.29 |
 |   F7/F8 Muxes  |    <0.001 |       11 |     63400 |            0.02 |
-|   Others       |     0.000 |       24 |       --- |             --- |
-| Signals        |    <0.001 |     2872 |       --- |             --- |
-| I/O            |     0.010 |       38 |       210 |           18.10 |
+|   Others       |     0.000 |       22 |       --- |             --- |
+| Signals        |    <0.001 |     2874 |       --- |             --- |
+| I/O            |     0.010 |       22 |       210 |           10.48 |
 | Static Power   |     0.097 |          |           |                 |
-| Total          |     0.110 |          |           |                 |
+| Total          |     0.111 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -141,7 +141,7 @@ Table of Contents
 +-----------+-----------+
 | Name      | Power (W) |
 +-----------+-----------+
-| Proj_Code |     0.013 |
+| Proj_Code |     0.014 |
 +-----------+-----------+
 
 

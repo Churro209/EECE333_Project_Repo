@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
-| Date         : Wed Dec 10 20:36:43 2025
+| Date         : Wed Dec 10 23:01:50 2025
 | Host         : EECE-L-KB211-05 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file Proj_Code_utilization_synth.rpt -pb Proj_Code_utilization_synth.pb
 | Design       : Proj_Code
@@ -31,8 +31,8 @@ Table of Contents
 +-------------------------+------+-------+------------+-----------+-------+
 |        Site Type        | Used | Fixed | Prohibited | Available | Util% |
 +-------------------------+------+-------+------------+-----------+-------+
-| Slice LUTs*             | 2137 |     0 |          0 |     63400 |  3.37 |
-|   LUT as Logic          | 2137 |     0 |          0 |     63400 |  3.37 |
+| Slice LUTs*             | 2136 |     0 |          0 |     63400 |  3.37 |
+|   LUT as Logic          | 2136 |     0 |          0 |     63400 |  3.37 |
 |   LUT as Memory         |    0 |     0 |          0 |     19000 |  0.00 |
 | Slice Registers         |  366 |     0 |          0 |    126800 |  0.29 |
 |   Register as Flip Flop |  366 |     0 |          0 |    126800 |  0.29 |
@@ -93,7 +93,7 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +-----------------------------+------+-------+------------+-----------+-------+
 |          Site Type          | Used | Fixed | Prohibited | Available | Util% |
 +-----------------------------+------+-------+------------+-----------+-------+
-| Bonded IOB                  |   38 |     0 |          0 |       210 | 18.10 |
+| Bonded IOB                  |   22 |     0 |          0 |       210 | 10.48 |
 | Bonded IPADs                |    0 |     0 |          0 |         2 |  0.00 |
 | PHY_CONTROL                 |    0 |     0 |          0 |         6 |  0.00 |
 | PHASER_REF                  |    0 |     0 |          0 |         6 |  0.00 |
@@ -149,16 +149,15 @@ Warning! For any ECO changes, please run place_design if there are unplaced inst
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT5     |  948 |                 LUT |
-| LUT4     |  657 |                 LUT |
+| LUT5     |  950 |                 LUT |
+| LUT4     |  658 |                 LUT |
 | CARRY4   |  509 |          CarryLogic |
 | FDRE     |  353 |        Flop & Latch |
-| LUT2     |  226 |                 LUT |
-| LUT6     |  215 |                 LUT |
-| LUT3     |  177 |                 LUT |
-| LUT1     |   66 |                 LUT |
+| LUT2     |  225 |                 LUT |
+| LUT6     |  213 |                 LUT |
+| LUT3     |  176 |                 LUT |
+| LUT1     |   67 |                 LUT |
 | OBUF     |   18 |                  IO |
-| OBUFT    |   16 |                  IO |
 | FDSE     |   13 |        Flop & Latch |
 | MUXF7    |   11 |               MuxFx |
 | IBUF     |    4 |                  IO |
